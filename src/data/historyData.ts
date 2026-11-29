@@ -2438,7 +2438,7 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     dayNumeric: 30,
     year: 1894,
     headline: "Swami Vivekananda on the Universal Significance of Sri Ramakrishna’s Life",
-    narrativeParagraph1: "Writing from the United States to his devoted disciple Alasinga Perumal in Madras, Swami Vivekananda described the extraordinary spiritual significance of Sri Ramakrishna’s life. He declared: **“The life of Shri Ramakrishna was an extraordinary searchlight under whose illumination one is able to really understand the whole scope of Hindu religion.”**",
+    narrativeParagraph1: "On November 30, 1894, writing from the United States to his devoted disciple Alasinga Perumal in Madras, Swami Vivekananda described the extraordinary spiritual significance of Sri Ramakrishna’s life. He declared: **“The life of Shri Ramakrishna was an extraordinary searchlight under whose illumination one is able to really understand the whole scope of Hindu religion.”**",
     narrativeParagraph2: "He explained that the Master demonstrated by his life what the Rishis and Avatars sought to teach: **“The books were theories, he was the realisation.”** Vivekananda further held that Sri Ramakrishna’s vision explained and reconciled the Vedas and Shastras through the idea of spiritual stages, teaching humanity not merely to tolerate other faiths, but to **“positively embrace them,”** since truth is the basis of all religions.",
     quote: "The life of Shri Ramakrishna was an extraordinary searchlight under whose illumination one is able to really understand the whole scope of Hindu religion.",
     quoteAuthor: "Swami Vivekananda",
