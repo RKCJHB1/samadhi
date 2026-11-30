@@ -2446,6 +2446,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImage: "/images/on-this-day/30thNovember.png"
   },
   {
+    date: "December 1",
+    monthNumeric: 11,
+    dayNumeric: 1,
+    year: 1898,
+    headline: "Swami Vivekananda Requests a Permanent Allowance for His Mother",
+    narrativeParagraph1: "On December 1, 1898, Swami Vivekananda wrote from Belur Math to Maharaja Ajit Singh of Khetri, expressing gratitude for the Maharaja’s ongoing support of Vivekananda’s mother, Bhuvaneswari Devi. He acknowledged the existing monthly allowance of Rs. 100 and requested that it be made permanent, so that she would continue receiving it after his death.",
+    narrativeParagraph2: "In the same letter, he asked for an additional Rs. 100 per month for his own lifetime, explaining that illness had increased his living expenses. He concluded: **“One thing more will I beg of you — if possible, the 100 Rs. a month for my mother be made permanent, so that even after my death it may regularly reach her.”**",
+    quote: "One thing more will I beg of you — if possible, the 100 Rs. a month for my mother be made permanent, so that even after my death it may regularly reach her.",
+    quoteAuthor: "Swami Vivekananda",
+    imageCaption: "Swami Vivekananda writing to Maharaja Ajit Singh of Khetri at Belur Math about support for his mother.",
+    customImage: "/images/on-this-day/1stDecember.png"
+  },
+  {
     date: "January 1",
     monthNumeric: 0,
     dayNumeric: 1,
