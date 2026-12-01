@@ -2468,7 +2468,7 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     narrativeParagraph2: "Thus, Swami Vivekananda’s long-cherished vision of a separate monastic order where women could pursue renunciation, spiritual realization, and service to humanity became a reality.",
     quote: "A separate monastic order where women could pursue renunciation, spiritual realization, and service to humanity became a reality.",
     quoteAuthor: "Historical account",
-    imageCaption: "Swami Shankarananda inaugurates Sri Sarada Math at Dakshineswar on December 2, 1954.",
+    imageCaption: "Swami Shankarananda inaugurates Sri Sarada Math (Dakshineswar) on December 2, 1954.",
     customImage: "/images/on-this-day/2ndDecember.png"
   },
   {
