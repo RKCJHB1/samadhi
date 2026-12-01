@@ -2459,6 +2459,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImage: "/images/on-this-day/1stDecember.png"
   },
   {
+    date: "December 2",
+    monthNumeric: 11,
+    dayNumeric: 2,
+    year: 1954,
+    headline: "Inauguration of Sri Sarada Math at Dakshineswar",
+    narrativeParagraph1: "On December 2, 1954, during the birth-centenary celebrations of Holy Mother Sri Sarada Devi, Swami Shankarananda, the seventh President of the Ramakrishna Math and Mission, inaugurated **Sri Sarada Math**, a monastic institution for women, on the eastern bank of the Ganga near Dakshineswar.",
+    narrativeParagraph2: "Thus, Swami Vivekananda’s long-cherished vision of a separate monastic order where women could pursue renunciation, spiritual realization, and service to humanity became a reality.",
+    quote: "A separate monastic order where women could pursue renunciation, spiritual realization, and service to humanity became a reality.",
+    quoteAuthor: "Historical account",
+    imageCaption: "Swami Shankarananda inaugurates Sri Sarada Math at Dakshineswar on December 2, 1954.",
+    customImage: "/images/on-this-day/2ndDecember.png"
+  },
+  {
     date: "January 1",
     monthNumeric: 0,
     dayNumeric: 1,
