@@ -2472,6 +2472,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImage: "/images/on-this-day/2ndDecember.png"
   },
   {
+    date: "December 3",
+    monthNumeric: 11,
+    dayNumeric: 3,
+    year: 1881,
+    headline: "Sri Ramakrishna at Manomohan Mitra’s House in Calcutta",
+    narrativeParagraph1: "On Saturday, December 3, 1881, Sri Ramakrishna visited the Calcutta residence of his householder disciple Manomohan Mitra. Keshab Chandra Sen arrived with Brahmo devotees, and Ram Chandra Datta and other devotees were present. After a reading and exposition from the *Bhagavata*, Trailokya sang devotional songs, and the Master danced in spiritual ecstasy.",
+    narrativeParagraph2: "Teaching the householders to fulfil worldly duties without forgetting God, he told Keshab and the other devotees: **“They are heroes indeed who can pray to God in the midst of their worldly activities.”** He compared them to those who strive for God-realization while carrying heavy loads on their heads, assuring them that divine grace makes even the seemingly impossible possible.",
+    quote: "They are heroes indeed who can pray to God in the midst of their worldly activities.",
+    quoteAuthor: "Sri Ramakrishna",
+    imageCaption: "Sri Ramakrishna dances in spiritual ecstasy at Manomohan Mitra’s house in Calcutta on December 3, 1881.",
+    customImage: "/images/on-this-day/3rdDecember.jpg"
+  },
+  {
     date: "January 1",
     monthNumeric: 0,
     dayNumeric: 1,
