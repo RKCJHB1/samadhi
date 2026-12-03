@@ -2485,6 +2485,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImage: "/images/on-this-day/3rdDecember.jpg"
   },
   {
+    date: "December 4",
+    monthNumeric: 11,
+    dayNumeric: 4,
+    year: 1899,
+    headline: "Sister Nivedita’s Letter to Josephine MacLeod — Preparing for the Worship of the Divine Mother",
+    narrativeParagraph1: "Writing from Chicago (112 Lincoln Park Boulevard) on the evening of Monday, December 4, 1899, Sister Nivedita told her friend Josephine MacLeod, whom she addressed as **“My Beloved Impresario,”** that she had little to do until Sunday.",
+    narrativeParagraph2: "She wrote that **“the next two days must be spent in Mother-Worship for the great Day comes.”** She added that, although she could not explain it to herself, **“Kali seems the only appropriate note to strike at such a time.”** The letter reflects her devotion to the Divine Mother and the influence of Sri Ramakrishna and Swami Vivekananda on her spiritual life.",
+    quote: "The next two days must be spent in Mother-Worship for the great Day comes.",
+    quoteAuthor: "Sister Nivedita",
+    imageCaption: "Sister Nivedita writing to Josephine MacLeod from Chicago on December 4, 1899, preparing for the worship of the Divine Mother.",
+    customImage: "/images/on-this-day/4thDecember.png"
+  },
+  {
     date: "January 1",
     monthNumeric: 0,
     dayNumeric: 1,
