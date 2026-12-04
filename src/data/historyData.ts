@@ -2498,6 +2498,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImage: "/images/on-this-day/4thDecember.png"
   },
   {
+    date: "December 5",
+    monthNumeric: 11,
+    dayNumeric: 5,
+    year: 1895,
+    headline: "Swami Vivekananda on Vedanta’s Prospects in England and Germany",
+    narrativeParagraph1: "On December 5, 1895, aboard the R.M.S. Britannic en route from England to America, Swami Vivekananda wrote to Alberta Sturges. Glad that she was enjoying the Alps, he observed: **“It is always in such places that the human soul aspires for freedom.”**",
+    narrativeParagraph2: "Reflecting on his work, he said he had found England’s ground **“all prepared”** by learned men. He was convinced his work **“will have more hold on England than America.”** He admitted, **“I have changed a good deal of my opinion about England, and I am glad to confess it.”** He was sure Vedanta would **“do still better in Germany”** and said he was **“coming back to England next summer.”**",
+    quote: "I have changed a good deal of my opinion about England, and I am glad to confess it.",
+    quoteAuthor: "Swami Vivekananda",
+    imageCaption: "Swami Vivekananda aboard the R.M.S. Britannic writing to Alberta Sturges on December 5, 1895.",
+    customImage: "/images/on-this-day/5thDecember.png"
+  },
+  {
     date: "January 1",
     monthNumeric: 0,
     dayNumeric: 1,
