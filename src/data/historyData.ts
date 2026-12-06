@@ -2607,6 +2607,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     imageCaption: "Warm flame of a diya glowing in the shrine room, reflecting maternal blessing and light."
   },
   {
+    date: "December 7",
+    monthNumeric: 11,
+    dayNumeric: 7,
+    year: 1928,
+    headline: "December 7, 1928: Swami Shivananda on the Spiritual Foundation of Selfless Service",
+    narrativeParagraph1: "At Belur Math, Swami Shivananda (Mahapurush Maharaj), a direct disciple of Sri Ramakrishna, gave an inspiring instruction on the relationship between meditation and service. He urged spiritual aspirants to set aside time every day to commune with God, explaining that meditation gradually destroys the ego and transforms the attitude with which one serves others.",
+    narrativeParagraph2: "Meditation on God will obliterate the ego, and He will then be all in all. Only when your mind reaches this state, will you be able to do genuine philanthropic work.",
+    quote: "Meditation on God will obliterate the ego, and He will then be all in all. Only when your mind reaches this state, will you be able to do genuine philanthropic work.",
+    quoteAuthor: "Swami Shivananda",
+    imageCaption: "Swami Shivananda at Belur Math, teaching the spiritual foundation of meditation and selfless service.",
+    customImages: ["/images/on-this-day/7thDecember.png"]
+  },
+  {
     date: "December 9",
     monthNumeric: 11,
     dayNumeric: 9,
