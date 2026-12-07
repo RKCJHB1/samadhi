@@ -2620,6 +2620,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImages: ["/images/on-this-day/7thDecember.png"]
   },
   {
+    date: "December 8",
+    monthNumeric: 11,
+    dayNumeric: 8,
+    year: 1895,
+    headline: "December 8, 1895: Swami Vivekananda Featured in the New York World",
+    narrativeParagraph1: "Just two days after returning to New York from England, Swami Vivekananda was featured in the New York World in an article titled Abou Ben Adhem's Ideal: Swami Vivekananda the Yogi, Comes from Bombay, Preaching Love for His Fellow-Man. Highlighting his universal vision of religious harmony, the newspaper reported that all religions are equally valid and emphasized righteous living according to one's conscience. Through this message, Swamiji affirmed that genuine religion transcends sectarian differences and finds fulfilment in love for one's fellow human beings.",
+    narrativeParagraph2: "",
+    quote: "Let me help my fellowman; that is all I seek.",
+    quoteAuthor: "Swami Vivekananda",
+    imageCaption: "Swami Vivekananda featured in the New York World, 1895.",
+    customImages: ["/images/on-this-day/8thDecember.png"]
+  },
+  {
     date: "December 9",
     monthNumeric: 11,
     dayNumeric: 9,
