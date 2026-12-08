@@ -2637,7 +2637,7 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     monthNumeric: 11,
     dayNumeric: 9,
     year: 1898,
-    headline: "December 9, 1898: Swami Vivekananda Consecrates the New Belur Math",
+    headline: "December 9, 1898: Swami Vivekananda Consecrates the New Math at Belur",
     narrativeParagraph1: "On this historic day, Swami Vivekananda formally consecrated the new Ramakrishna Math at Belur, installing the image of Sri Ramakrishna in its shrine. After worshipping the Master's sacred relics, Swamiji led a procession from Nilambar Mukherjee's garden house, carrying the copper urn containing the holy relics on his right shoulder to the new monastery grounds beside the Ganga. Recalling the Master's assurance that he would go wherever Swamiji carried him, he declared that Sri Ramakrishna would establish his permanent seat there for the welfare of many. Envisioning the Math as a centre of universal harmony, Swamiji laid the foundation for an institution dedicated to the ideal of Atmano mokshartham jagat hitaya cha—for one's own liberation and the welfare of the world.",
     narrativeParagraph2: "",
     quote: "Atmano mokshartham jagat hitaya cha—for one's own liberation and the welfare of the world.",
