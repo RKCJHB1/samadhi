@@ -2637,12 +2637,13 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     monthNumeric: 11,
     dayNumeric: 9,
     year: 1898,
-    headline: "Swami Vivekananda Consecrates the Land of Belur Math",
-    narrativeParagraph1: "On this cold morning, Swami Vivekananda carried the sacred urn containing the holy relics of Sri Ramakrishna on his shoulders to the newly purchased property at Belur. Walking barefoot on the banks of the Ganges, Swamiji placed the urn on the ground and performed a special worship, praying that the Math would become a center of spiritual awakening and refuge of peace for centuries.",
-    narrativeParagraph2: "Swamiji remarked: 'By the power of the Lord's relics deposited here, this place will become a great power center, from which spiritual vibes will radiate across the globe.' The land became the permanent headquarters of the Ramakrishna Order, establishing a place of pilgrimage for spiritual seekers worldwide.",
-    quote: "Let this Math be the center of all spiritual forces. Whoever comes here will find peace of mind and inspiration.",
+    headline: "December 9, 1898: Swami Vivekananda Consecrates the New Belur Math",
+    narrativeParagraph1: "On this historic day, Swami Vivekananda formally consecrated the new Ramakrishna Math at Belur, installing the image of Sri Ramakrishna in its shrine. After worshipping the Master's sacred relics, Swamiji led a procession from Nilambar Mukherjee's garden house, carrying the copper urn containing the holy relics on his right shoulder to the new monastery grounds beside the Ganga. Recalling the Master's assurance that he would go wherever Swamiji carried him, he declared that Sri Ramakrishna would establish his permanent seat there for the welfare of many. Envisioning the Math as a centre of universal harmony, Swamiji laid the foundation for an institution dedicated to the ideal of Atmano mokshartham jagat hitaya cha—for one's own liberation and the welfare of the world.",
+    narrativeParagraph2: "",
+    quote: "Atmano mokshartham jagat hitaya cha—for one's own liberation and the welfare of the world.",
     quoteAuthor: "Swami Vivekananda",
-    imageCaption: "Peaceful waters of the river Ganges flowing by Belur Math beneath a terracotta dawn sky."
+    imageCaption: "Swami Vivekananda consecrating the new Ramakrishna Math at Belur beside the Ganga.",
+    customImages: ["/images/on-this-day/9thDecember.png"]
   },
   {
     date: "December 22",
