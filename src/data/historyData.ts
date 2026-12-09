@@ -2646,6 +2646,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImages: ["/images/on-this-day/9thDecember.png"]
   },
   {
+    date: "December 10",
+    monthNumeric: 11,
+    dayNumeric: 10,
+    year: 1881,
+    headline: "December 10, 1881: Sri Ramakrishna’s Photograph and the Festival at Rajendra Mitra’s House",
+    narrativeParagraph1: "Sri Ramakrishna visited the Bengal Photographers' Studio in Radhabazar, Calcutta, where his famous standing portrait was taken. Arranged by Surendra Nath Mitra, the photograph captured the Master entering samadhi before the camera.",
+    narrativeParagraph2: "Later that day, he attended a devotional gathering at Rajendra Mitra’s house, where Mahendra Goswami recited from the Bhagavata. Singing and dancing in spiritual ecstasy, Sri Ramakrishna repeatedly entered samadhi.",
+    quote: "Attend to all your duties while keeping your mind fixed on God.",
+    quoteAuthor: "Sri Ramakrishna",
+    imageCaption: "Sri Ramakrishna poses for his famous standing photograph and enters samadhi at a devotional gathering at Rajendra Mitra’s house.",
+    customImages: ["/images/on-this-day/10thDecember.jpg"]
+  },
+  {
     date: "December 22",
     monthNumeric: 11,
     dayNumeric: 22,
