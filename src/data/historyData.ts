@@ -2659,6 +2659,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImages: ["/images/on-this-day/10thDecember.jpg"]
   },
   {
+    date: "December 11",
+    monthNumeric: 11,
+    dayNumeric: 11,
+    year: 1885,
+    headline: "December 11, 1885: Sri Ramakrishna Moves to the Cossipore Garden House",
+    narrativeParagraph1: "Following Dr. Mahendralal Sarkar’s advice that a change of surroundings might benefit his failing health, devotees moved Sri Ramakrishna from Shyampukur to the spacious Cossipore Garden House. The property, belonging to Gopal Chandra Ghosh, was rented by the devotees, with householder disciple Surendranath Mitra bearing the major portion of the expenses.",
+    narrativeParagraph2: "Over the next eight months, until his passing on August 16, 1886, the Master devoted his remaining strength to the spiritual training of Narendranath and his brother disciples, binding them together through intense spiritual practice, selfless service and love. This period laid the foundation of the future Ramakrishna Order. Even amid his physical suffering, he told M.: **“I am bearing all this cheerfully, for otherwise you would be weeping.”** On another occasion, he revealed his extraordinary vision: **“I see that God alone has become everything.”**",
+    quote: "I see that God alone has become everything.",
+    quoteAuthor: "Sri Ramakrishna",
+    imageCaption: "Sri Ramakrishna at the Cossipore Garden House, spiritually guiding Narendra and his brother disciples.",
+    customImages: ["/images/on-this-day/11thDecember.png"]
+  },
+  {
     date: "December 22",
     monthNumeric: 11,
     dayNumeric: 22,
