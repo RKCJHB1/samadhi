@@ -2672,6 +2672,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImages: ["/images/on-this-day/11thDecember.png"]
   },
   {
+    date: "December 12",
+    monthNumeric: 11,
+    dayNumeric: 12,
+    year: 1899,
+    headline: "December 12, 1899: Swami Vivekananda Lectures on the Vedic Conception of the Universe",
+    narrativeParagraph1: "On this day, Swami Vivekananda delivered a lecture at Unity Church in Los Angeles, under the auspices of the Southern California Academy of Sciences. Entitled **“The Cosmos, or the Veda Conception of the Universe,”** the lecture explored ancient Indian understandings of the unity of existence and the relationship between God and nature.",
+    narrativeParagraph2: "",
+    quote: "",
+    quoteAuthor: "",
+    imageCaption: "Swami Vivekananda lecturing at Unity Church in Los Angeles on “The Cosmos, or the Veda Conception of the Universe.”",
+    customImages: ["/images/on-this-day/12thDecember.png"]
+  },
+  {
     date: "December 22",
     monthNumeric: 11,
     dayNumeric: 22,
