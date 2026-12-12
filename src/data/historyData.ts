@@ -2685,6 +2685,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImages: ["/images/on-this-day/12thDecember.png"]
   },
   {
+    date: "December 13",
+    monthNumeric: 11,
+    dayNumeric: 13,
+    year: 1896,
+    headline: "December 13, 1896: Swami Vivekananda's Practical Guidance on Spiritual Living",
+    narrativeParagraph1: "Writing from London just days before departing for India, Swami Vivekananda shared practical guidance on daily spiritual living in a letter to an American lady. Highlighting renunciation, non-resistance, and non-destructiveness as humanity's highest ideals, he wrote: **“Doing the duty of the time is the best way, and if it is done only as a duty, it does not make us attached.”**",
+    narrativeParagraph2: "He also celebrated sacred aesthetics, declaring that **“Music is the highest art and, to those who understand, is the highest worship,”** while affirming that evil is overcome through the steady growth of good.",
+    quote: "Doing the duty of the time is the best way, and if it is done only as a duty, it does not make us attached.",
+    quoteAuthor: "Swami Vivekananda",
+    imageCaption: "Swami Vivekananda writing practical guidance on spiritual living from London.",
+    customImage: "/images/on-this-day/13thDecember.jpg"
+  },
+  {
     date: "December 22",
     monthNumeric: 11,
     dayNumeric: 22,
