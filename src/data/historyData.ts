@@ -2698,6 +2698,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImage: "/images/on-this-day/13thDecember.jpg"
   },
   {
+    date: "December 14",
+    monthNumeric: 11,
+    dayNumeric: 14,
+    year: 1912,
+    headline: "December 14, 1912: Swami Turiyananda on Overcoming Dryness in Spiritual Practice",
+    narrativeParagraph1: "Writing to Swami Nirupamananda (Sridhar) on overcoming dryness in spiritual practice, Swami Turiyananda urged him never to abandon daily japam and meditation, even when they brought no immediate joy.",
+    narrativeParagraph2: "Explaining that the inability to experience the sweetness of spiritual disciplines arises from **avidya (ignorance)**, he encouraged him to persevere with love and zeal, assuring him that spiritual gloom would gradually disappear and divine love would awaken. He offered a simple but powerful assurance: **“In this world an employer pays his employees. Will not God give you anything if you work for him?”**",
+    quote: "In this world an employer pays his employees. Will not God give you anything if you work for him?",
+    quoteAuthor: "Swami Turiyananda",
+    imageCaption: "Swami Nirupamananda writing with quiet devotion, inspired by Swami Turiyananda's guidance on perseverance in spiritual practice.",
+    customImage: "/images/on-this-day/14thDecember.jpeg"
+  },
+  {
     date: "December 22",
     monthNumeric: 11,
     dayNumeric: 22,
