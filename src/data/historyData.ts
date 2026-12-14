@@ -2711,6 +2711,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImage: "/images/on-this-day/14thDecember.jpeg"
   },
   {
+    date: "December 15",
+    monthNumeric: 11,
+    dayNumeric: 15,
+    year: 1908,
+    headline: "December 15, 1908: Birth of Swami Ranganathananda",
+    narrativeParagraph1: "Born as Shankaran Kutty in the village of Trikkur near Thrissur, Kerala, Swami Ranganathananda discovered **The Gospel of Sri Ramakrishna** at about fourteen, inspiring him to dedicate his life to spiritual realization.",
+    narrativeParagraph2: "He joined the Ramakrishna Order at Mysore in 1926 and went on to become one of its most distinguished exponents of Practical Vedanta. Through extensive lecture tours covering fifty countries, he brought the harmony of Vedantic wisdom and modern scientific thought to audiences across the world. He later served as the thirteenth President of the Ramakrishna Math and Ramakrishna Mission (1998–2005), exemplifying his ideal of **“Godward passion and manward love.”**",
+    quote: "Godward passion and manward love.",
+    quoteAuthor: "Swami Ranganathananda",
+    imageCaption: "Swami Ranganathananda, distinguished exponent of Practical Vedanta and thirteenth President of the Ramakrishna Math and Mission.",
+    customImage: "/images/on-this-day/15thDecember.png"
+  },
+  {
     date: "December 22",
     monthNumeric: 11,
     dayNumeric: 22,
