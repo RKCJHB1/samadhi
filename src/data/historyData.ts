@@ -2724,6 +2724,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImage: "/images/on-this-day/15thDecember.png"
   },
   {
+    date: "December 16",
+    monthNumeric: 11,
+    dayNumeric: 16,
+    year: 1912,
+    headline: "December 16, 1912: Holy Mother on Tapasya and Spiritual Moods",
+    narrativeParagraph1: "During her stay in Varanasi, Holy Mother Sri Sarada Devi spoke with a disciple about spiritual visions and the importance of **tapasya (austerity)**, recalling her own **Panchatapa** practice at Nilambar Babu's rented house in Belur.",
+    narrativeParagraph2: "Referring to Sri Ramakrishna's words, **“I have made the mould; now you may cast the image,”** she explained their deeper significance: **“To cast the image means to meditate and contemplate on the Master, to think of the various incidents of his life. By meditating on him, one gets all the spiritual moods.”**",
+    quote: "To cast the image means to meditate and contemplate on the Master, to think of the various incidents of his life. By meditating on him, one gets all the spiritual moods.",
+    quoteAuthor: "Holy Mother Sri Sarada Devi",
+    imageCaption: "Holy Mother Sri Sarada Devi sharing spiritual guidance with a disciple.",
+    customImage: "/images/on-this-day/16thDecember.jpeg"
+  },
+  {
     date: "December 22",
     monthNumeric: 11,
     dayNumeric: 22,
