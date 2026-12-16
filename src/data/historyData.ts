@@ -2737,6 +2737,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImage: "/images/on-this-day/16thDecember.jpeg"
   },
   {
+    date: "December 17",
+    monthNumeric: 11,
+    dayNumeric: 17,
+    year: 1883,
+    headline: "December 17, 1883: Sri Ramakrishna on Ecstatic Love for Satchidananda",
+    narrativeParagraph1: "On a Monday morning at Dakshineswar, Sri Ramakrishna sat with M. and the elderly physician Dr. Madhu, summarizing the essence of spiritual life: **“The whole thing, in a nutshell, is that one must develop ecstatic love for Satchidananda.”**",
+    narrativeParagraph2: "Holding up Sita—whom he had seen in a vision utterly absorbed in Rama and oblivious to her outer body—as the supreme ideal of cultivating Prakriti’s devotion as friend, handmaid, or mother, the Master affirmed M.’s remark: **“Mad! That's the word. One must become mad with love in order to realize God.”**",
+    quote: "The whole thing, in a nutshell, is that one must develop ecstatic love for Satchidananda.",
+    quoteAuthor: "Sri Ramakrishna",
+    imageCaption: "Sri Ramakrishna sharing the essence of spiritual life with M. and Dr. Madhu at Dakshineswar.",
+    customImage: "/images/on-this-day/17thDecember.jpg"
+  },
+  {
     date: "December 22",
     monthNumeric: 11,
     dayNumeric: 22,
