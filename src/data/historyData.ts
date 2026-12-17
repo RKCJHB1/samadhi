@@ -2750,6 +2750,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImage: "/images/on-this-day/17thDecember.jpg"
   },
   {
+    date: "December 18",
+    monthNumeric: 11,
+    dayNumeric: 18,
+    year: 1909,
+    headline: "December 18, 1909: Holy Mother's Assurance to Her Disciple",
+    narrativeParagraph1: "On December 18, 1909, at Jayrambati, Holy Mother Sri Sarada Devi was preparing betel-rolls on her verandah while Swami Arupananda sat nearby eating puffed rice.",
+    narrativeParagraph2: "When he asked her not to detain him long and pleaded that she take him along when his final hour came, she lovingly reassured him: **“I have already said, I will come and carry you along with me.”**",
+    quote: "I have already said, I will come and carry you along with me.",
+    quoteAuthor: "Holy Mother Sri Sarada Devi",
+    imageCaption: "Holy Mother Sri Sarada Devi lovingly reassuring Swami Arupananda at Jayrambati.",
+    customImage: "/images/on-this-day/18thDecember.png"
+  },
+  {
     date: "December 22",
     monthNumeric: 11,
     dayNumeric: 22,
