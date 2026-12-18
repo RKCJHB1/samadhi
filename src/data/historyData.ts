@@ -2763,6 +2763,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImage: "/images/on-this-day/18thDecember.png"
   },
   {
+    date: "December 19",
+    monthNumeric: 11,
+    dayNumeric: 19,
+    year: 1924,
+    headline: "December 19, 1924: Golap-Ma Passes Away",
+    narrativeParagraph1: "On December 19, 1924, at 4:08 p.m., Golap-Ma, a direct disciple of Sri Ramakrishna and devoted companion of Holy Mother Sri Sarada Devi, passed away at Udbodhan House, the Holy Mother's residence in Baghbazar, Kolkata.",
+    narrativeParagraph2: "She had continued to live there for four years after Mother's mahasamadhi in 1920. A few days before her passing, she told a monk that she often saw a girl in an ochre cloth, wearing a rudraksha garland and carrying a trident, come out of her body.",
+    quote: "",
+    quoteAuthor: "",
+    imageCaption: "Golap-Ma seated near a window as a vision of the Divine Mother appears before her.",
+    customImage: "/images/on-this-day/19thDecember.png"
+  },
+  {
     date: "December 22",
     monthNumeric: 11,
     dayNumeric: 22,
