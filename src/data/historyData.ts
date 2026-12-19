@@ -2776,6 +2776,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImage: "/images/on-this-day/19thDecember.png"
   },
   {
+    date: "December 20",
+    monthNumeric: 11,
+    dayNumeric: 20,
+    year: 1895,
+    headline: "December 20, 1895: Swami Vivekananda's Letter to Alasinga Perumal",
+    narrativeParagraph1: "On December 20, 1895, from his residence at 228 West 39th Street in New York, Swami Vivekananda wrote an inspiring letter to his devoted disciple Alasinga Perumal in Madras.",
+    narrativeParagraph2: "Amid an exhausting schedule of two or three lectures a day, Swamiji urged his fellow workers to practise patience, purity, unity and unwavering faith in the Guru. Emphasising the power of steadfast devotion, he declared: **“Mind you, the Guru-Bhakta will conquer the world—this is the one evidence of history. ... It is faith that makes a lion of a man.”**",
+    quote: "Mind you, the Guru-Bhakta will conquer the world—this is the one evidence of history. ... It is faith that makes a lion of a man.",
+    quoteAuthor: "Swami Vivekananda",
+    imageCaption: "Swami Vivekananda writing a letter to Alasinga Perumal from New York.",
+    customImage: "/images/on-this-day/20thDecember.png"
+  },
+  {
     date: "December 22",
     monthNumeric: 11,
     dayNumeric: 22,
