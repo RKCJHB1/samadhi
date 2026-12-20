@@ -2789,6 +2789,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImage: "/images/on-this-day/20thDecember.png"
   },
   {
+    date: "December 21",
+    monthNumeric: 11,
+    dayNumeric: 21,
+    year: 1921,
+    headline: "December 21, 1921: Consecration of Holy Mother's Temple at Belur Math",
+    narrativeParagraph1: "On December 21, 1921, Holy Mother's sixty-eighth birthday by the lunar calendar, Swami Saradananda dedicated Sri Sri Mayer Mandir at Belur Math. The temple stands on the bank of the Ganga, on the spot where Holy Mother's mortal remains were cremated in July 1920.",
+    narrativeParagraph2: "Swami Saradananda laid its foundation stone on December 31, 1920, and completed the temple within a year through his tireless efforts and devotion. The shrine stands as an enduring symbol of Holy Mother's universal love and motherhood. Her words continue to illuminate countless lives: **“If you want peace, do not find fault with others. Rather see your own faults. Learn to make the whole world your own. No one is a stranger, my child; the whole world is your own.”**",
+    quote: "If you want peace, do not find fault with others. Rather see your own faults. Learn to make the whole world your own. No one is a stranger, my child; the whole world is your own.",
+    quoteAuthor: "Holy Mother Sri Sarada Devi",
+    imageCaption: "Sri Sri Mayer Mandir at Belur Math, dedicated by Swami Saradananda on December 21, 1921.",
+    customImage: "/images/on-this-day/21stDecember.png"
+  },
+  {
     date: "December 22",
     monthNumeric: 11,
     dayNumeric: 22,
