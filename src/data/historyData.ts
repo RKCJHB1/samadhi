@@ -2806,12 +2806,13 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     monthNumeric: 11,
     dayNumeric: 22,
     year: 1853,
-    headline: "Advent of Holy Mother Sri Sarada Devi",
-    narrativeParagraph1: "On this day, Sri Sarada Devi was born in the quiet village of Jayrambati, Bengal. Born to extremely simple, devout parents, she grew up in the lap of nature. Her marriage to Sri Ramakrishna was an entirely spiritual union, and she became his first disciple, observing his high spiritual states and absorbing his teachings of maternal love, patience, and non-judgment.",
-    narrativeParagraph2: "Following Sri Ramakrishna's passing, Holy Mother became the beloved spiritual guide of the young monastic brotherhood and thousands of lay devotees. Her life of unconditioned motherly affection, quiet dignity, and endless patience represents the pinnacle of spiritual motherhood in the modern age.",
-    quote: "If you want peace, do not look at another's faults. Rather look at your own. Learn to make the main world your own. No one is a stranger, my child.",
+    headline: "December 22, 1853: Birth of Holy Mother Sri Sarada Devi",
+    narrativeParagraph1: "On December 22, 1853, in the quiet village of Jayrambati in Bankura district, present-day West Bengal, Holy Mother Sri Sarada Devi, originally named Saradamani, was born to Ramachandra Mukhopadhyay and Shyamasundari Devi. The spiritual consort of Sri Ramakrishna and the embodiment of universal motherhood, she exemplified compassion, selfless love, forbearance and quiet strength.",
+    narrativeParagraph2: "After the Master's passing, she became the spiritual mother and guide of his disciples and the growing Ramakrishna Movement, embracing all without distinction and offering solace and spiritual guidance to countless seekers. Her timeless assurance continues to inspire devotees across the world:",
+    quote: "I am the mother of the wicked, as I am the mother of the virtuous. Never fear. Whenever you are in distress, just say to yourself, 'I have a mother.'",
     quoteAuthor: "Holy Mother Sri Sarada Devi",
-    imageCaption: "Spiritual diya glowing in front of the holy portrait of Holy Mother, bringing silent warm guidance."
+    imageCaption: "Holy Mother Sri Sarada Devi, the embodiment of universal motherhood.",
+    customImage: "/images/on-this-day/22ndDecember.png"
   },
   {
     date: "December 24",
