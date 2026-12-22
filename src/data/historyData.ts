@@ -2815,6 +2815,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImage: "/images/on-this-day/22ndDecember.png"
   },
   {
+    date: "December 23",
+    monthNumeric: 11,
+    dayNumeric: 23,
+    year: 1885,
+    headline: "December 23, 1885: Sri Ramakrishna's Boundless Love and the Vision of Christ's Followers",
+    narrativeParagraph1: "On a Wednesday at the Cossipore Garden House, where he was staying for medical treatment, Sri Ramakrishna poured out boundless love and grace upon his disciples. Touching Kalipada Ghosh's chest, he blessed him saying: \"May your inner spirit be awakened!\" Stroking Kalipada's chin, he assured all present that those who had sincerely called upon God or performed their daily religious duties would surely find their way to him.",
+    narrativeParagraph2: "Later that evening, speaking to M., he explained that whenever God incarnates, some of His devotees accompany Him to the earth. He then revealed a remarkable vision in which he had seen Shashi (later Swami Ramakrishnananda) and Sarat (later Swami Saradananda) among the followers of Christ.",
+    quote: "May your inner spirit be awakened!",
+    quoteAuthor: "Sri Ramakrishna",
+    imageCaption: "Sri Ramakrishna blessing his disciples at the Cossipore Garden House.",
+    customImage: "/images/on-this-day/23rdDecember.jpg"
+  },
+  {
     date: "December 24",
     monthNumeric: 11,
     dayNumeric: 24,
