@@ -2840,16 +2840,4 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     imageCaption: "The sacred dhuni fire at Antpur, where the young disciples made their vow of renunciation beneath the starlit sky.",
     customImages: ["/images/on-this-day/24thDecember.png"]
   },
-  {
-    date: "December 24",
-    monthNumeric: 11,
-    dayNumeric: 24,
-    year: 1932,
-    headline: "Inauguration of the Ramakrishna Mission Students Home",
-    narrativeParagraph1: "On December 24, 1932, Swami Shivananda, the second President of the Ramakrishna Order, formally dedicated the expansive new building of the Students' Home and charitable dispensary in Madras. Born out of the vision to provide free education and residential support to orphaned and underprivileged youth, this institute pioneered technical and value-based education.",
-    narrativeParagraph2: "Operating on the principle of 'service to God in man,' the Students' Home became a glowing model of character-oriented instruction. Today, it stands as a legendary institution in South India, continuing to mold young minds in the spirit of self-reliance, dedication, and nation-building.",
-    quote: "Give them character, give them strength, and they will carve their own paths. True education is that which fits one for life.",
-    quoteAuthor: "Swami Shivananda",
-    imageCaption: "A sacred clay lamp glowing brightly, symbolizing the fire of spiritual illumination lit on Kalpataru Day."
-  }
 ];
