@@ -2832,12 +2832,13 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     monthNumeric: 11,
     dayNumeric: 24,
     year: 1886,
-    headline: "Young Disciples Take Informal Serene Vows of Renunciation",
-    narrativeParagraph1: "On Christmas Eve in 1886, Swami Vivekananda and his brother-disciples gathered around a sacred dhuni fire in the courtyard of Antpur, Kolkata, the village home of Swami Premananda. They spent the entire night in meditation and spiritual songs, chanting of ancient sages and the renunciation of worldly ties.",
-    narrativeParagraph2: "Swamiji spoke with fiery eloquence about the life and self-sacrifice of Jesus Christ, urging his brothers to abandon all worldly pursuits to realize God and work for the salvation of humanity. Only later did they realize it was Christmas Eve, reinforcing the universal, Christ-like light that inspired their monastic brotherhood.",
-    quote: "Let us carry our cross. The path of renunciation is steep, but it leads directly to the Light of the eternal Self.",
-    quoteAuthor: "Swami Vivekananda",
-    imageCaption: "Sacred dhuni fire crackling gently in the cool winter breeze, symbolizing spiritual purity and dedication."
+    headline: "December 24, 1886: The Sacred Vow at Antpur",
+    narrativeParagraph1: "At Antpur, the family home of Baburam (later Swami Premananda), several young disciples of Sri Ramakrishna including Narendra and Baburam—gathered around a sacred dhuni fire beneath the starlit sky. Inspired by Narendra's impassioned account of the life, renunciation, and self-sacrifice of Jesus Christ and his apostles, they resolved to renounce worldly life and dedicate themselves to God-realisation and the welfare of humanity.",
+    narrativeParagraph2: "Only afterwards did they realise that the night was Christmas Eve. This solemn occasion strengthened their spiritual brotherhood and commitment to monastic life, which was formally sealed through the Viraja Homa at Baranagar Math in January 1887. This historic event laid the foundation of the Ramakrishna monastic Order.",
+    quote: "",
+    quoteAuthor: "",
+    imageCaption: "The sacred dhuni fire at Antpur, where the young disciples made their vow of renunciation beneath the starlit sky.",
+    customImages: ["/images/on-this-day/24thDecember.png"]
   },
   {
     date: "December 24",
