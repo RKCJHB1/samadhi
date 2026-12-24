@@ -2840,4 +2840,17 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     imageCaption: "The sacred dhuni fire at Antpur, where the young disciples made their vow of renunciation beneath the starlit sky.",
     customImages: ["/images/on-this-day/24thDecember.png"]
   },
+  {
+    date: "December 25",
+    monthNumeric: 11,
+    dayNumeric: 25,
+    year: 1901,
+    headline: "December 25, 1901: Swami Vivekananda's Message of Surrender to the Divine Mother",
+    narrativeParagraph1: "From Belur Math, Swami Vivekananda wrote a deeply touching Christmas letter to Sister Christine, who had recently lost her mother. Rather than offering conventional words of consolation, he reminded her of their shared faith in the Divine Mother and the wisdom of accepting Her will in both joy and sorrow.",
+    narrativeParagraph2: "He wrote: \"Well, the Mother phenomenal has merged in the Mother absolute, eternal. Thy will be done.\" He concluded with a beautiful metaphor of spiritual dedication, describing the devotee as a soldier of the Divine Queen, entrusted with a sacred mission while leaving all that is dear to Her care. The letter reveals Swamiji's profound compassion, his understanding of surrender, and his unwavering faith in the Divine Mother.",
+    quote: "Well, the Mother phenomenal has merged in the Mother absolute, eternal. Thy will be done.",
+    quoteAuthor: "Swami Vivekananda",
+    imageCaption: "Swami Vivekananda at Belur Math, writing a Christmas letter of surrender and consolation to Sister Christine.",
+    customImages: ["/images/on-this-day/25thDecember.jpg"]
+  },
 ];
