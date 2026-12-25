@@ -2853,4 +2853,17 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     imageCaption: "Swami Vivekananda at Belur Math, writing a Christmas letter of surrender and consolation to Sister Christine.",
     customImages: ["/images/on-this-day/25thDecember.jpg"]
   },
+  {
+    date: "December 26",
+    monthNumeric: 11,
+    dayNumeric: 26,
+    year: 1883,
+    headline: "26 December 1883: Sri Ramakrishna's Visit to Yogodyan (Kankurgachi)",
+    narrativeParagraph1: "On the afternoon of Wednesday, 26 December 1883, Sri Ramakrishna travelled by carriage to the newly acquired garden of his devotee Ram Chandra Datta at Kankurgachi, accompanied by M. (Mahendranath Gupta), Manilal Mallick and a few other devotees. Delighted by the beauty, serenity and solitude of the place, he first visited the sacred Tulsi grove and remarked, **\"It is a fine place. You can easily meditate on God here.\"**",
+    narrativeParagraph2: "He subsequently visited a small room beside the pond, observing that its atmosphere resembled that of a shrine. He also instructed Ram Chandra to establish a Panchavati in the northeastern corner of the garden. Following this sacred visit, the garden came to be known as **Yogodyan**, meaning a garden congenial to spiritual contemplation.",
+    quote: "It is a fine place. You can easily meditate on God here.",
+    quoteAuthor: "Sri Ramakrishna",
+    imageCaption: "Sri Ramakrishna's visit to Ram Chandra Datta's garden at Kankurgachi, later known as Yogodyan, on 26 December 1883.",
+    customImages: ["/images/on-this-day/26thDecember.jpg"]
+  },
 ];
