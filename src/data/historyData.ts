@@ -2866,4 +2866,17 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     imageCaption: "Sri Ramakrishna's visit to Ram Chandra Datta's garden at Kankurgachi, later known as Yogodyan, on 26 December 1883.",
     customImages: ["/images/on-this-day/26thDecember.jpg"]
   },
+  {
+    date: "December 27",
+    monthNumeric: 11,
+    dayNumeric: 27,
+    year: 1899,
+    headline: "December 27, 1899: Nag Mahashay's Mahasamadhi",
+    narrativeParagraph1: "At his humble ancestral home in Deobhog (in present-day Bangladesh), Nag Mahashay (Durga Charan Nag), one of Sri Ramakrishna's foremost householder disciples, passed away, entering mahasamadhi. Born in 1846, he lived a life of extraordinary humility, self-effacement, renunciation, and selfless service to guests, the poor, and holy men.",
+    narrativeParagraph2: "Even as his body weakened under a prolonged illness, his devotion remained unwavering. During his final days, he frequently entered samadhi. His life became a luminous example of Sri Ramakrishna's teaching that one can remain a householder while living wholly absorbed in God, untouched by worldly attachments.",
+    quote: "",
+    quoteAuthor: "",
+    imageCaption: "Nag Mahashay (Durga Charan Nag), 1846–1899, a householder disciple of Sri Ramakrishna.",
+    customImages: ["/images/on-this-day/27thDecember.jpg"]
+  },
 ];
