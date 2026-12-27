@@ -2879,4 +2879,17 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     imageCaption: "Nag Mahashay (Durga Charan Nag), 1846–1899, a householder disciple of Sri Ramakrishna.",
     customImages: ["/images/on-this-day/27thDecember.jpg"]
   },
+  {
+    date: "December 28",
+    monthNumeric: 11,
+    dayNumeric: 28,
+    year: 1902,
+    headline: "December 28, 1902: Swami Turiyananda on True Sympathy and Love",
+    narrativeParagraph1: "**December 28, 1902:** In a letter written to Harimohan, Swami Turiyananda emphasised that genuine spiritual character develops through heartfelt sympathy and love, rather than mere scholarship or intellectualism:",
+    narrativeParagraph2: "",
+    quote: "Human character is formed through true sympathy and love, and not through erudition or intellectualism. If you have real feeling for others, and if your life is pure, stainless, and unselfish, then the Divine Mother will make the impossible possible through you. Merely scholarly lecturing does not bear any result. This is the secret.",
+    quoteAuthor: "Swami Turiyananda",
+    imageCaption: "Swami Turiyananda on true sympathy and love, from his letter to Harimohan dated December 28, 1902.",
+    customImages: ["/images/on-this-day/28thDecember.png"]
+  },
 ];
