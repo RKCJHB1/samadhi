@@ -2892,4 +2892,17 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     imageCaption: "Swami Turiyananda on true sympathy and love, from his letter to Harimohan dated December 28, 1902.",
     customImages: ["/images/on-this-day/28thDecember.png"]
   },
+  {
+    date: "December 29",
+    monthNumeric: 11,
+    dayNumeric: 29,
+    year: 1883,
+    headline: "December 29, 1883: Sri Ramakrishna's Loving Concern for M.",
+    narrativeParagraph1: "**December 29, 1883:** On a Saturday, the new-moon day, at about one o'clock in the afternoon, Sri Ramakrishna was preparing to visit the Kali Temple at Kalighat. He intended to stop at Adhar's house, as Adhar was to accompany him. While the carriage waited near the north porch of the Master's room at Dakshineswar, Mahendranath Gupta (M.), the recorder of the **Gospel of Sri Ramakrishna**, approached and asked, \"Sir, may I also go with you?\" When M. explained that he wished to visit his home in Calcutta, the Master asked, \"Must you go home? Why? You are quite all right here.\"",
+    narrativeParagraph2: "This brief exchange reveals the Master's affectionate concern for M. and his wish that the disciple should remain in the spiritually uplifting company of the Master rather than become distracted by worldly engagements.",
+    quote: "",
+    quoteAuthor: "",
+    imageCaption: "Sri Ramakrishna and Mahendranath Gupta (M.) at Dakshineswar on December 29, 1883.",
+    customImages: ["/images/on-this-day/29thDecember.jpg"]
+  },
 ];
