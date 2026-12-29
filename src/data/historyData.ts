@@ -2905,4 +2905,17 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     imageCaption: "Sri Ramakrishna and Mahendranath Gupta (M.) at Dakshineswar on December 29, 1883.",
     customImages: ["/images/on-this-day/29thDecember.jpg"]
   },
+  {
+    date: "December 30",
+    monthNumeric: 11,
+    dayNumeric: 30,
+    year: 1883,
+    headline: "December 30, 1883: Sri Ramakrishna and the Vedantist Monk at Dakshineswar",
+    narrativeParagraph1: "**December 30, 1883:** On a Sunday afternoon at Dakshineswar, Sri Ramakrishna received a Vedantist monk brought by Ram, whom the Master had met near a neighbouring garden a few days earlier. During their spiritual conversation, the Master sang **\"Cherish my precious Mother Syama\"**, expressing the joy of ecstatic love for the Divine Mother.",
+    narrativeParagraph2: "At about four o'clock, when the Kali temple doors opened, Sri Ramakrishna walked to the shrine with the monk, accompanied by M. The Master prostrated before Mother Kali, while the monk repeatedly bowed his head with folded hands. Returning from the temple, Sri Ramakrishna smiled and asked M., **\"Did you notice that the sadhu bowed before Kali?\"** The incident illustrates the harmony of the personal and impersonal aspects of the Divine, and Sri Ramakrishna's teaching that Kali and Brahman are one and the same Reality.",
+    quote: "Did you notice that the sadhu bowed before Kali?",
+    quoteAuthor: "Sri Ramakrishna",
+    imageCaption: "Sri Ramakrishna prostrating before Mother Kali at Dakshineswar, while the Vedantist monk bows with folded hands and M. looks on, December 30, 1883.",
+    customImages: ["/images/on-this-day/30thDecember.png"]
+  },
 ];
