@@ -2918,4 +2918,17 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     imageCaption: "Sri Ramakrishna prostrating before Mother Kali at Dakshineswar, while the Vedantist monk bows with folded hands and M. looks on, December 30, 1883.",
     customImages: ["/images/on-this-day/30thDecember.png"]
   },
+  {
+    date: "December 31",
+    monthNumeric: 11,
+    dayNumeric: 31,
+    year: 1900,
+    headline: "December 31, 1900: Swami Vivekananda's Journey to Mayavati",
+    narrativeParagraph1: "On Monday, December 31, 1900, Swami Vivekananda and his party reached Paurhapani (also spelt Paharpani) at about 3 p.m., having travelled approximately seven and a half miles from Dhari. Out of consideration for the porters, Swamiji allowed them to stop for tea and a smoke. As a result, the party could not reach the Mournalla Dak Bungalow and had to spend the final night of the nineteenth century in a tiny roadside shop.",
+    narrativeParagraph2: "The following morning, they continued their arduous journey through twelve inches of freshly fallen snow, reaching Mournalla on January 1. After another overnight halt at Dhunaghat, Swamiji finally arrived at Advaita Ashrama, Mayavati, on January 3, 1901.",
+    quote: "",
+    quoteAuthor: "",
+    imageCaption: "Swami Vivekananda and his party on the journey to Mayavati, December 31, 1900.",
+    customImages: ["/images/on-this-day/31stDecember.png"]
+  },
 ];
