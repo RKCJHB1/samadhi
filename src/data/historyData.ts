@@ -2524,18 +2524,6 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImages: ["/images/on-this-day/1stJanuary.png"]
   },
   {
-    date: "January 1",
-    monthNumeric: 0,
-    dayNumeric: 1,
-    year: 1909,
-    headline: "Inauguration of the Holy Udbodhan House in Baghbazar",
-    narrativeParagraph1: "On January 1, 1909, the newly built house in Baghbazar, North Calcutta, was inaugurated to serve as the editorial office of the Bengali organ 'Udbodhan' and the town residence of Holy Mother Sri Sarada Devi. Built through the dedicated efforts of Swami Saradananda, this simple house became a sacred sanctuary of maternal love and spiritual guidance.",
-    narrativeParagraph2: "Holy Mother lived inside this building during her frequent visits to Calcutta, personally tending to monastic disciples, simple devotees, and the poor. It stands today as 'Mayer Bari' (Mother's House), a quiet place of pilgrimage where thousands feel the continuing, silent embrace of her divine motherhood.",
-    quote: "If you want peace, do not look at another's faults. Rather look at your own. Learn to make the world your own.",
-    quoteAuthor: "Holy Mother Sri Sarada Devi",
-    imageCaption: "Warm flame of a diya glowing in the shrine room, reflecting maternal blessing and light."
-  },
-  {
     date: "January 12",
     monthNumeric: 0,
     dayNumeric: 12,
