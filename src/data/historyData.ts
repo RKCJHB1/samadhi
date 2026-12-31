@@ -2515,12 +2515,13 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     monthNumeric: 0,
     dayNumeric: 1,
     year: 1886,
-    headline: "Sri Ramakrishna Blesses Devotees on Kalpataru Day",
-    narrativeParagraph1: "On this historic afternoon at the Cossipore Garden House near Calcutta, Sri Ramakrishna felt well enough to walk in the garden. There, he met several of his householder disciples who had gathered. Recognizing their deep devotion, Sri Ramakrishna entered an elevated spiritual state and blessed them collectively, saying: 'What more shall I say to you? May you all be spiritually awakened!'",
-    narrativeParagraph2: "Upon his touch and blessing, the devotees experienced profound ecstasies and spiritual visions, feeling an overwhelming surge of divine love. This event is revered across the Ramakrishna Order as 'Kalpataru Day'—signifying the Great Master as the wish-fulfilling tree of spiritual grace, open to all seekers of Truth.",
-    quote: "Spiritual awakening is the true beginning of real life. Pray for selfless devotion and pure love for the Divine.",
+    headline: "January 1, 1886 — Kalpataru Day",
+    narrativeParagraph1: "At the Cossipore garden house, Sri Ramakrishna had been seriously ill and largely confined to his room because of his throat ailment. On New Year's Day, however, his health seemed somewhat better, and he came downstairs around three o'clock for a stroll in the garden. The devotees gathered there were delighted to see him out of his room and enjoying the fresh air.",
+    narrativeParagraph2: "Turning to playwright Girish Chandra Ghosh, He asked why Girish proclaimed Him an Incarnation of God. Girish knelt before Him and replied that even sages like Vyasa and Valmiki could not adequately express His glory. Deeply moved, the Master entered an exalted spiritual mood and blessed the assembled devotees, saying, **\"What more shall I say? I bless you all. Be illumined!\"** As the devotees approached Him, He touched them one by one, awakening profound spiritual experiences in them. This extraordinary outpouring of divine grace is celebrated as **Kalpataru Day**, the Day of the Wish-Fulfilling Tree.",
+    quote: "What more shall I say? I bless you all. Be illumined!",
     quoteAuthor: "Sri Ramakrishna",
-    imageCaption: "A sacred clay lamp glowing brightly, symbolizing the fire of spiritual illumination lit on Kalpataru Day."
+    imageCaption: "Sri Ramakrishna blessing devotees at the Cossipore garden house on Kalpataru Day, January 1, 1886.",
+    customImages: ["/images/on-this-day/1stJanuary.png"]
   },
   {
     date: "January 1",

@@ -61,13 +61,11 @@ const isFutureDateInYear = (monthName: string, day: number) => {
     // ignore
   }
   const saDate = getSASTTime();
-  const currentMonthIdx = saDate.getMonth();
-  const currentDayVal = saDate.getDate();
   const targetMonthIdx = MONTH_DEFS.findIndex(m => m.name === monthName);
-
-  if (targetMonthIdx > currentMonthIdx) return true;
-  if (targetMonthIdx === currentMonthIdx && day > currentDayVal) return true;
-  return false;
+  // Each calendar day stays available after its first occurrence since launch.
+  const firstYear = targetMonthIdx === 1 && day === 29 ? 2028
+    : targetMonthIdx < 4 || (targetMonthIdx === 4 && day < 31) ? 2027 : 2026;
+  return new Date(firstYear, targetMonthIdx, day) > saDate;
 };
 
 // Converts **bold** markers in narrative text to HTML <strong><em> tags
@@ -187,23 +185,6 @@ const drawCenteredRichLine = (
   ctx.textAlign = "center";
 };
 
-const isBeforeLaunchDate = (monthName: string, day: number) => {
-  try {
-    if (new URLSearchParams(window.location.search).get('preview') === 'true') {
-      return false;
-    }
-  } catch (e) {
-    // ignore
-  }
-  const targetMonthIdx = MONTH_DEFS.findIndex(m => m.name === monthName);
-  const launchMonthIdx = 4; // May
-  const launchDayVal = 31;
-
-  if (targetMonthIdx < launchMonthIdx) return true;
-  if (targetMonthIdx === launchMonthIdx && day < launchDayVal) return true;
-  return false;
-};
-
 interface HistoryEvent {
   id?: string;
   date: string;
@@ -246,8 +227,6 @@ export default function OnThisDay() {
             const mName = MONTH_DEFS[mIndex].name;
             if (isFutureDateInYear(mName, dPart)) {
               return { month: currentMonthName, day: currentDayVal };
-            } else if (isBeforeLaunchDate(mName, dPart)) {
-              return { month: "May", day: 31 }; // Launch date fallback
             } else {
               return { month: mName, day: dPart };
             }
@@ -256,10 +235,6 @@ export default function OnThisDay() {
       }
     } catch (e) {
       console.warn("Could not parse initial date from URL:", e);
-    }
-
-    if (isBeforeLaunchDate(currentMonthName, currentDayVal)) {
-      return { month: "May", day: 31 };
     }
 
     return { month: currentMonthName, day: currentDayVal };
@@ -454,7 +429,7 @@ export default function OnThisDay() {
   const prevDayNum = selectedDay > 1
     ? selectedDay - 1
     : MONTH_DEFS[(getMonthIndex(selectedMonth) - 1 + 12) % 12].days;
-  const isPrevDisabled = isBeforeLaunchDate(prevMonthName, prevDayNum);
+  const isPrevDisabled = isFutureDateInYear(prevMonthName, prevDayNum);
 
   // Synchronous Fetch (now purely static without API)
   useEffect(() => {
@@ -581,7 +556,7 @@ export default function OnThisDay() {
       prevDay = prevMonthDef.days;
     }
 
-    if (isBeforeLaunchDate(prevMonth, prevDay)) return;
+    if (isPrevDisabled) return;
 
     setSelectedMonth(prevMonth);
     setSelectedDay(prevDay);
@@ -1675,16 +1650,20 @@ export default function OnThisDay() {
                   </label>
                   <div className="grid grid-cols-3 gap-1.5">
                     {MONTH_DEFS.map((monthDef) => {
-                      const isMonthFuture = isFutureDateInYear(monthDef.name, 1);
-                      const isMonthPast = isBeforeLaunchDate(monthDef.name, monthDef.days);
-                      const isDisabled = isMonthFuture || isMonthPast;
+                      const firstDay = monthDef.name === "May" ? 31 : 1;
+                      const isDisabled = isFutureDateInYear(monthDef.name, firstDay);
 
                       return (
                         <button
                           key={monthDef.name}
-                          onClick={() => !isDisabled && setSelectedMonth(monthDef.name)}
+                          onClick={() => {
+                            if (selectedDay > monthDef.days || isFutureDateInYear(monthDef.name, selectedDay)) {
+                              setSelectedDay(firstDay);
+                            }
+                            setSelectedMonth(monthDef.name);
+                          }}
                           disabled={isDisabled}
-                          title={isMonthFuture ? "Future months are not yet available" : isMonthPast ? "Dates before May 31st are not available" : undefined}
+                          title={isDisabled ? "Future months are not yet available" : undefined}
                           className={`py-1.5 px-2 text-xs font-bold rounded-md border text-center transition-all ${
                             isDisabled
                               ? 'opacity-30 cursor-not-allowed bg-stone-50 border-stone-100 text-stone-400'
@@ -1710,16 +1689,14 @@ export default function OnThisDay() {
                       { length: MONTH_DEFS[getMonthIndex(selectedMonth)].days },
                       (_, i) => i + 1
                     ).map((d) => {
-                      const isDayFuture = isFutureDateInYear(selectedMonth, d);
-                      const isDayPast = isBeforeLaunchDate(selectedMonth, d);
-                      const isDisabled = isDayFuture || isDayPast;
+                      const isDisabled = isFutureDateInYear(selectedMonth, d);
 
                       return (
                         <button
                           key={d}
                           onClick={() => !isDisabled && setSelectedDay(d)}
                           disabled={isDisabled}
-                          title={isDayFuture ? "Future dates are not yet available" : isDayPast ? "Dates before May 31st are not available" : undefined}
+                          title={isDisabled ? "Future dates are not yet available" : undefined}
                           className={`aspect-square text-xs font-bold rounded-md flex items-center justify-center transition-all ${
                             isDisabled
                               ? 'opacity-30 cursor-not-allowed bg-stone-50 text-stone-400'
