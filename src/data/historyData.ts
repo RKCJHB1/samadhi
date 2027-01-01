@@ -2524,6 +2524,19 @@ export const PRELOADED_EVENTS: OnThisDayEvent[] = [
     customImages: ["/images/on-this-day/1stJanuary.png"]
   },
   {
+    date: "January 2",
+    monthNumeric: 0,
+    dayNumeric: 2,
+    year: 1901,
+    headline: "January 2, 1901: Swami Vivekananda's Journey through the Kumaon Himalayas",
+    narrativeParagraph1: "On January 2, 1901, after the snow had thawed, Swami Vivekananda continued his journey from Mournalla through Devidhura to Dhunaghat, covering approximately twenty-one miles.",
+    narrativeParagraph2: "Accompanied by Swamis Shivananda and Sadananda, he was travelling towards Advaita Ashrama, Mayavati, where he arrived around noon the following day, January 3.",
+    quote: "",
+    quoteAuthor: "",
+    imageCaption: "Swami Vivekananda and his companions travelling through the Kumaon Himalayas on January 2, 1901.",
+    customImages: ["/images/on-this-day/2ndJanuary.png"]
+  },
+  {
     date: "January 12",
     monthNumeric: 0,
     dayNumeric: 12,
